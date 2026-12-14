@@ -1,0 +1,38 @@
+# Stylized Game VFX
+
+Technical art studies and downloadable assets for stylized real-time effects. The projects include editable Blender scenes, custom GPU shaders, and Unity URP integration files.
+
+| Project | Blender | Unity URP | Validation documented in the original project |
+| --- | --- | --- | --- |
+| Arcane Shield | Editable scene and GPU renderer | FBX, textures, shaders, and C# driver for manual setup | Blender production scene tested on Windows. Unity runtime and performance unverified. |
+| Reality Fracture | Editable scene and GPU renderer | Experimental Unity 6 URP package, demo scene, and assets | Blender render checks documented. C# compilation and package references checked. Unity Editor playback, shader compilation, and runtime performance unverified. |
+
+## 01 · Arcane Shield
+
+![Arcane Shield impact spreading across the dome](01-ArcaneShield/Preview.jpg)
+
+A hex-pattern barrier dents and rebounds on impact. The effect combines a curved mesh, GPU shading, texture masks, and camera-facing particles.
+
+- [Project and setup](01-ArcaneShield/README.md) · [Download Blender scene](01-ArcaneShield/WaterShield.blend?raw=true) · [Game assets](01-ArcaneShield/Game/)
+- Blender guides in [English](01-ArcaneShield/Guide_EN.md) and [한국어](01-ArcaneShield/Guide_KO.md) · [Illustrated PDF](01-ArcaneShield/WaterShield_Guide.pdf)
+- Unity guides in [English](01-ArcaneShield/Unity_EN.md) and [한국어](01-ArcaneShield/Unity_KO.md) · [Asset license](01-ArcaneShield/LICENSE.md)
+
+## 02 · Reality Fracture
+
+![Reality Fracture wireframe and rendered effect](02-RealityFracture/Preview.jpg)
+
+Eighteen interlocking pieces split and reassemble in a spatial distortion study with GPU shading and a separate Unity URP port.
+
+- [Project and setup](02-RealityFracture/README.md) · [Download Blender scene](02-RealityFracture/RealityFracture.blend?raw=true) · [Download Unity package](02-RealityFracture/Unity/RealityFracture.unitypackage?raw=true)
+- Guides in [English](02-RealityFracture/Guide_EN.md) and [한국어](02-RealityFracture/Guide_KO.md) · [Render checks](02-RealityFracture/RENDER_REPORT.md) · [Mesh and performance notes](02-RealityFracture/PERFORMANCE_REPORT.md)
+- [Asset license](02-RealityFracture/LICENSE.md) · [Third-party notices](02-RealityFracture/THIRD_PARTY_NOTICES.md)
+
+Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
+
+## AI-assisted workflow
+
+AI assists with Blender scripting, shader development, iteration, and technical documentation.
+
+## Reuse
+
+Each project's license identifies the files it covers and the conditions for use. The listed game assets require attribution and permit commercial use under the project-specific terms. Consult the linked licenses before reusing any file, including presentation material.
