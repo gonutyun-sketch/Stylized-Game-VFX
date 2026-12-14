@@ -48,7 +48,7 @@ You may not sell the covered assets themselves, including substantially similar 
 Include the following credit in game credits, documentation, or another reasonably accessible location:
 
 Arcane Shield — Painterly 3D / gonutyun-sketch  
-https://github.com/gonutyun-sketch/Painterly-3D-Blender/tree/main/04-ArcaneShield
+https://github.com/gonutyun-sketch/Stylized-Game-VFX/tree/main/01-ArcaneShield
 
 Include a copy of this license or a link to it with the attribution. Standalone redistribution must retain this license notice.
 
