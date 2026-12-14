@@ -7,6 +7,8 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Arcane Shield | Editable scene and GPU renderer | FBX, textures, shaders, and C# driver for manual setup | Blender production scene tested on Windows. Unity runtime and performance unverified. |
 | Reality Fracture | Editable scene and GPU renderer | Experimental Unity 6 URP package, demo scene, and assets | Blender render checks documented. C# compilation and package references checked. Unity Editor playback, shader compilation, and runtime performance unverified. |
 
+| Frost Bloom | Editable Cycles scene and PROCESS / FINAL render pipeline | Blender-only release | Offline rendering and video playback checked |
+
 ## 01 · Arcane Shield
 
 ![Arcane Shield impact spreading across the dome](01-ArcaneShield/Preview.jpg)
@@ -26,6 +28,15 @@ Eighteen interlocking pieces split and reassemble in a spatial distortion study 
 - [Project and setup](02-RealityFracture/README.md) · [Download Blender scene](02-RealityFracture/RealityFracture.blend?raw=true) · [Download Unity package](02-RealityFracture/Unity/RealityFracture.unitypackage?raw=true)
 - Guides in [English](02-RealityFracture/Guide_EN.md) and [한국어](02-RealityFracture/Guide_KO.md) · [Render checks](02-RealityFracture/RENDER_REPORT.md) · [Mesh and performance notes](02-RealityFracture/PERFORMANCE_REPORT.md)
 - [Asset license](02-RealityFracture/LICENSE.md) · [Third-party notices](02-RealityFracture/THIRD_PARTY_NOTICES.md)
+
+## 03 · Frost Bloom
+
+![Frost Bloom wireframe and painterly ice effect](03-FrostBloom/Preview.jpg)
+
+A stylized crystalline ice effect with procedural growth, painterly shading, ground frost and rhythmic impacts. The Blender project was developed with AI assistance. Unity integration remains unverified.
+
+- [Project and setup](03-FrostBloom/README.md) · [Blender scene](03-FrostBloom/FrostBloom.blend?raw=true) · [Source ZIP](03-FrostBloom/FrostBloom_Source.zip?raw=true)
+- [English guide](03-FrostBloom/Guide_EN.md) · [Asset license](03-FrostBloom/LICENSE.md) · [Third-party notices](03-FrostBloom/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 
