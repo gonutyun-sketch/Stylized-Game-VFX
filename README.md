@@ -6,8 +6,8 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | --- | --- | --- | --- |
 | Arcane Shield | Editable scene and GPU renderer | FBX, textures, shaders, and C# driver for manual setup | Blender production scene tested on Windows. Unity runtime and performance unverified. |
 | Reality Fracture | Editable scene and GPU renderer | Experimental Unity 6 URP package, demo scene, and assets | Blender render checks documented. C# compilation and package references checked. Unity Editor playback, shader compilation, and runtime performance unverified. |
-
 | Frost Bloom | Editable Cycles scene and PROCESS / FINAL render pipeline | Blender-only release | Offline rendering and video playback checked |
+| Celestial Judgment | Editable EEVEE scene and build scripts | Prefab, shaders, meshes, C# component and demo scene | Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shader compilation, player playback and performance measured. Other versions and platforms untested. |
 
 ## 01 · Arcane Shield
 
@@ -37,6 +37,16 @@ A stylized crystalline ice effect with procedural growth, painterly shading, gro
 
 - [Project and setup](03-FrostBloom/README.md) · [Blender scene](03-FrostBloom/FrostBloom.blend?raw=true) · [Source ZIP](03-FrostBloom/FrostBloom_Source.zip?raw=true)
 - [English guide](03-FrostBloom/Guide_EN.md) · [Asset license](03-FrostBloom/LICENSE.md) · [Third-party notices](03-FrostBloom/THIRD_PARTY_NOTICES.md)
+
+## 04 · Celestial Judgment
+
+![Celestial Judgment wireframe and rendered shockwave](04-CelestialJudgment/Preview.jpg)
+
+A giant sword of light forms in the sky, falls, strikes the ground and breaks into light. The same meshes, shaders and timing run in Blender and in real time in Unity URP.
+
+- [Project and setup](04-CelestialJudgment/README.md) · [Blender scene](04-CelestialJudgment/CelestialJudgment.blend?raw=true) · [Unity assets](04-CelestialJudgment/Unity/Assets/CelestialJudgment/)
+- Guides in [English](04-CelestialJudgment/Guide_EN.md) and [한국어](04-CelestialJudgment/Guide_KO.md) · [Illustrated PDF](04-CelestialJudgment/CelestialJudgment_Guide.pdf) · [Validation report](04-CelestialJudgment/VALIDATION_REPORT.md)
+- [Asset license](04-CelestialJudgment/LICENSE.md) · [Third-party notices](04-CelestialJudgment/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 
