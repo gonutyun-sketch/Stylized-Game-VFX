@@ -8,6 +8,7 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Reality Fracture | Editable scene and GPU renderer | Experimental Unity 6 URP package, demo scene, and assets | Blender render checks documented. C# compilation and package references checked. Unity Editor playback, shader compilation, and runtime performance unverified. |
 | Frost Bloom | Editable Cycles scene and PROCESS / FINAL render pipeline | Blender-only release | Offline rendering and video playback checked |
 | Celestial Judgment | Editable EEVEE scene and build scripts | Prefab, shaders, meshes, C# component and demo scene | Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shader compilation, player playback and performance measured. Other versions and platforms untested. |
+| Healing VFX | Four reusable collections and an animated material | Four transparent flipbooks for engine import | Tested in Blender 4.3.2. Engine playback unverified. |
 
 ## 01 · Arcane Shield
 
@@ -48,6 +49,15 @@ A giant sword of light forms in the sky, falls, strikes the ground and breaks in
 - Guides in [English](04-CelestialJudgment/Guide_EN.md) and [한국어](04-CelestialJudgment/Guide_KO.md) · [Illustrated PDF](04-CelestialJudgment/CelestialJudgment_Guide.pdf) · [Validation report](04-CelestialJudgment/VALIDATION_REPORT.md)
 - [Asset license](04-CelestialJudgment/LICENSE.md) · [Third-party notices](04-CelestialJudgment/THIRD_PARTY_NOTICES.md)
 
+## 05 · Healing VFX
+
+[![Four green healing effects on grey capsules](05-HealingVFX/Preview.jpg)](05-HealingVFX/HealingVFX.mp4)
+
+Rising crosses, a double pulse, converging wisps and a spiral share one animated green surface glow. Use the Blender collections separately or play a transparent 8 × 8 flipbook on a billboard.
+
+- [Setup and usage](05-HealingVFX/README.md) · [한국어 가이드](05-HealingVFX/Guide_KO.md) · [Blender scene](05-HealingVFX/HealingVFX.blend?raw=true) · [PNG flipbooks](05-HealingVFX/Flipbooks/)
+- [Silent comparison](05-HealingVFX/HealingVFX.mp4?raw=true) · [Asset license](05-HealingVFX/LICENSE.md) · [Third-party notices](05-HealingVFX/THIRD_PARTY_NOTICES.md)
+
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 
 ## AI-assisted workflow
@@ -57,3 +67,4 @@ AI assists with Blender scripting, shader development, iteration, and technical 
 ## Reuse
 
 Each project's license identifies the files it covers and the conditions for use. The listed game assets require attribution and permit commercial use under the project-specific terms. Consult the linked licenses before reusing any file, including presentation material.
+
