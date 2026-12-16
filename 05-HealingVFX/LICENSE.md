@@ -7,7 +7,7 @@ The table identifies the terms for each file type.
 | Files | License |
 | --- | --- |
 | Scripts and C++ code in `Source/` | GNU General Public License v3.0 or later. Full text in `Source/LICENSE-GPL-3.0.txt` |
-| `HealingVFX.blend`, the four PNG flipbooks, `Preview.jpg`, `HealingVFX.mp4` and the guides | Healing VFX Asset License v1.0, below |
+| `HealingVFX.blend`, the four PNG flipbooks, `Preview.jpg`, `HealingVFX.mp4`, the guides, Unity C# and shader source, prefabs, motion clips, materials, Unity metadata and the Unity package | Healing VFX Asset License v1.0, below |
 | `Source/fonts/` | SIL Open Font License 1.1, included in that directory |
 
 # Healing VFX Asset License v1.0

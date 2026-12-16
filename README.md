@@ -8,7 +8,8 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Reality Fracture | Editable scene and GPU renderer | Experimental Unity 6 URP package, demo scene, and assets | Blender render checks documented. C# compilation and package references checked. Unity Editor playback, shader compilation, and runtime performance unverified. |
 | Frost Bloom | Editable Cycles scene and PROCESS / FINAL render pipeline | Blender-only release | Offline rendering and video playback checked |
 | Celestial Judgment | Editable EEVEE scene and build scripts | Prefab, shaders, meshes, C# component and demo scene | Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shader compilation, player playback and performance measured. Other versions and platforms untested. |
-| Healing VFX | Four reusable collections and an animated material | Four transparent flipbooks for engine import | Tested in Blender 4.3.2. Engine playback unverified. |
+| Healing VFX | Four reusable collections and an animated material | Four 3D prefabs, surface aura and gallery | C# and clip tests passed. Unity playback unverified. |
+| Attack Up | Four reusable collections and an animated material | Four 3D prefabs, surface aura and gallery | C# and clip tests passed. Unity playback unverified. |
 
 ## 01 · Arcane Shield
 
@@ -53,10 +54,21 @@ A giant sword of light forms in the sky, falls, strikes the ground and breaks in
 
 [![Four green healing effects on grey capsules](05-HealingVFX/Preview.jpg)](05-HealingVFX/HealingVFX.mp4)
 
-Rising crosses, a double pulse, converging wisps and a spiral share one animated green surface glow. Use the Blender collections separately or play a transparent 8 × 8 flipbook on a billboard.
+Rising crosses, a double pulse, converging wisps and a spiral share one animated green surface glow. Try the 3D prefabs in Unity URP or use the transparent flipbooks in another engine.
 
+- [Unity URP package](05-HealingVFX/HealingVFX_URP.unitypackage?raw=true) · [Unity EN](05-HealingVFX/Unity_EN.md) · [Unity 한국어](05-HealingVFX/Unity_KO.md)
 - [Setup and usage](05-HealingVFX/README.md) · [한국어 가이드](05-HealingVFX/Guide_KO.md) · [Blender scene](05-HealingVFX/HealingVFX.blend?raw=true) · [PNG flipbooks](05-HealingVFX/Flipbooks/)
 - [Silent comparison](05-HealingVFX/HealingVFX.mp4?raw=true) · [Asset license](05-HealingVFX/LICENSE.md) · [Third-party notices](05-HealingVFX/THIRD_PARTY_NOTICES.md)
+
+## 06 · Attack Up
+
+[![Four amber attack buffs on grey capsules](06-AttackUp/Preview.jpg)](06-AttackUp/AttackUp.mp4)
+
+Stack rising chevrons, ignite a ring of flames, charge with lightning or spin two crescents around a character.
+
+- [Unity URP package](06-AttackUp/AttackUp_URP.unitypackage?raw=true) · [Unity EN](06-AttackUp/Unity_EN.md) · [Unity 한국어](06-AttackUp/Unity_KO.md)
+- [Setup and usage](06-AttackUp/README.md) · [Blender scene](06-AttackUp/AttackUp.blend?raw=true) · [PNG flipbooks](06-AttackUp/Flipbooks/)
+- [Silent comparison](06-AttackUp/AttackUp.mp4?raw=true) · [Asset license](06-AttackUp/LICENSE.md) · [Third-party notices](06-AttackUp/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 

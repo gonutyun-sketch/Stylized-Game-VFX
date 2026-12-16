@@ -1,5 +1,9 @@
 # Healing VFX
 
+[Download Unity URP package](HealingVFX_URP.unitypackage?raw=true) · [Unity guide](Unity_EN.md) · [Unity 한국어](Unity_KO.md)
+
+The Unity package includes four 3D mesh effects, a character overlay and a demo gallery. The comparison video was rendered offline. Unity Editor playback has not been verified.
+
 [Watch the silent comparison](HealingVFX.mp4?raw=true) · [Download the Blender file](HealingVFX.blend?raw=true) · [한국어 가이드](Guide_KO.md)
 
 <img src="Preview.jpg" width="360" alt="Four emerald healing animations on a grey capsule">
