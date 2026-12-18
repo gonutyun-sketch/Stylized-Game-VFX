@@ -123,7 +123,29 @@ Measured at frame 56, GAME_FRIENDLY reduces the effect from about 47,000 to abou
 
 The drivers read the frame rate of the current scene, so the timing in seconds stays the same at 24, 30 or 60 fps. The floor, grid, camera, reflection probe and render settings live in `SHOWCASE` and are not appended. For floor reflections in your own scene, enable **Ray Tracing** in the EEVEE render settings and use a glossy floor. The showcase uses a roughness of 0.05–0.09.
 
-## 6. Rendering tips
+## 6. Sound effects
+
+The `Audio` folder has three WAV files: 48 kHz, 16-bit, stereo.
+
+| File | Length | Use |
+| --- | --- | --- |
+| `LightningStrike_OneShot_A.wav` | 4.0 s | One strike, thunder from the seed 7 bolt |
+| `LightningStrike_OneShot_B.wav` | 4.0 s | One strike, thunder from the seed 8 bolt. Alternate A and B for variety |
+| `LightningStrike_Showcase_Loop_6s.wav` | 6.0 s | Soundtrack of the 360-frame showcase. It starts at frame 1 and loops without a gap |
+
+The one-shots start at effect time 0, the controller's `start_frame`. They play in this order:
+
+| Time | Sound |
+| --- | --- |
+| 0.0–0.6 s | Distant cloud rumble, hiss and accelerating crackle |
+| 0.598 s | The main impact: the crack, then thunder |
+| 0.6–1.3 s | Ground discharge, shockwave and sparks |
+| 1.236 s | The restrike |
+| to about 3.4 s | Fading thunder and residual crackle. The file fades to silence at 4.0 s |
+
+To play a one-shot only at the moment of impact, start it about 0.55 s into the file. This skips most of the build-up. The stereo image matches the showcase camera; for 3D positional audio, convert the file to mono in your engine. If `speed` changes the effect timing, the sound does not follow it.
+
+## 7. Rendering tips
 
 - The look was tuned for the **Khronos PBR Neutral** view transform at exposure −0.3. Other view transforms change the colour hierarchy. AgX in particular turns the bright cyan layers whiter.
 - The compositor adds a restrained Fog Glow. The effect also reads clearly with glare turned off: disable **Compositing** under Output Properties → Post Processing.

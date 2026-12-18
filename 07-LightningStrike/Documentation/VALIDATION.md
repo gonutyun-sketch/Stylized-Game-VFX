@@ -41,6 +41,17 @@ All checks were run on Windows 10 with Blender 5.2.2 LTS, an NVIDIA GTX 1660 SUP
 | Flipbooks | 2048 × 2048 RGBA. 32 and 64 frames. The alpha on every cell border is at most 1/255, so no content is cut at the cell edges. |
 | Engines | **Not tested** in Unity, Unreal Engine, Godot or any other engine. No performance figures are claimed. |
 
+## Sound effects
+
+| Check | Result |
+| --- | --- |
+| Source | All sound is synthesised by `Source/sound_synth.py` from noise and impulses. No samples or recordings are used. Running the published scripts on the published `.blend` reproduces the three WAV files byte for byte. |
+| Timing | The impact crack starts at 0.598 s effect time. In the showcase soundtrack this is 0.798 s and 3.798 s, matching frames 49 and 229. Muxed into the showcase video, the decoded audio lines up with the WAV with a 0 ms offset. |
+| Levels | Showcase −16.3 LUFS, One-shot A −16.3 LUFS, One-shot B −16.0 LUFS. True peak −1.2 dBTP on all three. |
+| Tails | The one-shots fall below −60 dB by 3.4 s and fade to silence at 4.0 s. The showcase soundtrack begins with the tail of an identical previous strike, so it loops seamlessly. |
+| Listening | The showcase soundtrack was reviewed by ear with the video and approved. The one-shots use the same synthesis and were checked with spectrograms only. |
+| Engines | Not tested in any game engine. |
+
 ## Privacy
 
 Every published file was checked for local user names, absolute paths and account details:
@@ -49,6 +60,7 @@ Every published file was checked for local user names, absolute paths and accoun
 - the decompressed `.blend` data, including text blocks, custom properties, image paths and the output path
 - FBX and GLB data
 - PNG and JPEG metadata
+- WAV files: only the format and data chunks are present
 
 Two problems were found and removed:
 

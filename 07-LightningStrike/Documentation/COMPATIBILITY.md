@@ -8,6 +8,7 @@
 | `Game/LightningStrike_GameMeshes.glb` | Any glTF 2.0 importer | Re-imported in Blender 5.2.2 only |
 | `Game/LightningStrike_GameMeshes.fbx` | Any FBX importer (binary FBX 7.4) | Re-imported in Blender 5.2.2 only |
 | `Flipbooks/*.png` | Any engine that can play a sprite sheet | Pixel content and layout checked only |
+| `Audio/*.wav` | Any engine or editor that reads PCM WAV | Format, levels and timing measured. Played back in the showcase video only |
 
 The Geometry Nodes setup, Blender drivers and EEVEE materials do not transfer to game engines. The exported files are what an engine can use. **No engine was tested.** Unity, Unreal Engine, Godot and others are untested, and no frame rate or performance figures are claimed.
 
@@ -41,6 +42,13 @@ The meshes were baked with the GAME_FRIENDLY preset. Each is a static snapshot o
   - Use clamp sampling and disable mipmaps or keep them low to avoid bleeding between cells.
 - **Bolt flipbook:** the cell covers 4.2 m wide by 8.4 m tall. The impact point is at the bottom centre, 0.25 m above the bottom edge, and the strike origin is near the top. Place it on a camera-facing quad (cylindrical billboard) whose pivot is at the bottom centre.
 - **Decal flipbook:** the cell covers 7.2 m × 7.2 m centred on the impact point, seen from above (image right = +X, image up = +Y in Blender). Lay it flat on the ground, slightly above it.
+
+## Sound effects (WAV)
+
+- PCM WAV, 48 kHz, 16-bit, stereo. There is no metadata chunk.
+- Integrated loudness about −16 LUFS, true peak −1.2 dBTP or lower.
+- The one-shots start at effect time 0, and the impact is at 0.598 s. See the [user guide](USER_GUIDE.md#6-sound-effects) for the timing.
+- Engines that use 44.1 kHz or compressed formats (Vorbis, ADPCM, MP3) convert on import. Loop points are not stored in the files. The showcase loop is seamless when played back to back.
 
 ## Blender versions
 

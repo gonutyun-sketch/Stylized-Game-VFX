@@ -1,6 +1,6 @@
 # Lightning Strike
 
-[Blender scene](LightningStrike.blend?raw=true) · [Game meshes](Game/) · [PNG flipbooks](Flipbooks/) · [User guide](Documentation/USER_GUIDE.md) · [Asset license](LICENSE.md)
+[Blender scene](LightningStrike.blend?raw=true) · [Game meshes](Game/) · [PNG flipbooks](Flipbooks/) · [Sound effects](Audio/) · [User guide](Documentation/USER_GUIDE.md) · [Asset license](LICENSE.md)
 
 ## Overview
 
@@ -32,6 +32,7 @@ The images are EEVEE renders of the included scene at 1080 × 1920. The showcase
   - the residue
 - **Reflections.** EEVEE screen-space ray tracing on a semi-gloss charcoal grid floor. The bolt's zig-zag stays recognisable in the reflection.
 - **Game exports.** Static FBX and GLB meshes with vertex colours, plus two transparent flipbooks.
+- **Sound effects.** Two one-shot strike sounds and the showcase soundtrack, as WAV files. They are synthesised from noise by the included script, timed to the effect, with no samples or recordings. The thunder is computed from the path of each bolt.
 
 ## Requirements
 
@@ -71,12 +72,13 @@ The procedural effect runs in Blender only. For engines, the project provides:
 - `Game/LightningStrike_GameMeshes.fbx` and `.glb`: three bolt variations, a ground discharge and an impact burst. They are baked from the GAME_FRIENDLY preset, with colour and energy in the vertex colour.
 - `Flipbooks/LightningStrike_Bolt_8x4.png`: a side-view billboard.
 - `Flipbooks/LightningStrike_GroundDecal_8x8.png`: a top-view floor decal.
+- `Audio/LightningStrike_OneShot_A.wav` and `_B.wav`: 4-second strike sounds that start with the effect. The impact lands at 0.598 s.
 
 The files were re-imported and checked in Blender 5.2. They have **not** been tested in Unity, Unreal Engine, Godot or any other engine. Engine performance has not been measured. See [COMPATIBILITY.md](Documentation/COMPATIBILITY.md) for formats, set-up notes and limits, and [VALIDATION.md](Documentation/VALIDATION.md) for what was checked.
 
 ## License
 
-- `LightningStrike.blend`, the game meshes, flipbooks, preview images and documentation are covered by the **Lightning Strike Asset License v1.0**. It permits commercial use with attribution.
+- `LightningStrike.blend`, the game meshes, flipbooks, sound effects, preview images and documentation are covered by the **Lightning Strike Asset License v1.0**. It permits commercial use with attribution.
 - The Python scripts in `Source/` are GPL-3.0-or-later.
 
 See [LICENSE.md](LICENSE.md) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).

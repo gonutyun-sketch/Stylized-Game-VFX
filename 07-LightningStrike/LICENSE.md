@@ -7,7 +7,7 @@ The table identifies the terms for each file type.
 | Files | License |
 | --- | --- |
 | Python scripts in `Source/` | GNU General Public License v3.0 or later. Full text in `Source/LICENSE-GPL-3.0.txt` |
-| `LightningStrike.blend`, `Game/` meshes, `Flipbooks/` PNGs, `Preview.jpg`, the images and guides in `Documentation/`, and this README | Lightning Strike Asset License v1.0, below |
+| `LightningStrike.blend`, `Game/` meshes, `Flipbooks/` PNGs, `Audio/` WAV files, `Preview.jpg`, the images and guides in `Documentation/`, and this README | Lightning Strike Asset License v1.0, below |
 
 # Lightning Strike Asset License v1.0
 
