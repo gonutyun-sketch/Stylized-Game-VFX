@@ -10,6 +10,7 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Celestial Judgment | Editable EEVEE scene and build scripts | Prefab, shaders, meshes, C# component and demo scene | Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shader compilation, player playback and performance measured. Other versions and platforms untested. |
 | Healing VFX | Four reusable collections and an animated material | Four 3D prefabs, surface aura and gallery | C# and clip tests passed. Unity playback unverified. |
 | Attack Up | Four reusable collections and an animated material | Four 3D prefabs, surface aura and gallery | C# and clip tests passed. Unity playback unverified. |
+| Lightning Strike | Procedural Geometry Nodes effect with one controller and two presets | No Unity package. FBX/GLB meshes and PNG flipbooks for any engine | Blender 5.2.2 renders, append and re-import checked. Engine playback unverified. |
 
 ## 01 · Arcane Shield
 
@@ -69,6 +70,16 @@ Stack rising chevrons, ignite a ring of flames, charge with lightning or spin tw
 - [Unity URP package](06-AttackUp/AttackUp_URP.unitypackage?raw=true) · [Unity EN](06-AttackUp/Unity_EN.md) · [Unity 한국어](06-AttackUp/Unity_KO.md)
 - [Setup and usage](06-AttackUp/README.md) · [Blender scene](06-AttackUp/AttackUp.blend?raw=true) · [PNG flipbooks](06-AttackUp/Flipbooks/)
 - [Silent comparison](06-AttackUp/AttackUp.mp4?raw=true) · [Asset license](06-AttackUp/LICENSE.md) · [Third-party notices](06-AttackUp/THIRD_PARTY_NOTICES.md)
+
+## 07 · Lightning Strike
+
+![Lightning strike hitting a dark grid floor with blue reflections](07-LightningStrike/Preview.jpg)
+
+A general-purpose lightning strike. A branching bolt forms, hits the ground and spreads into ground lightning, a torn shockwave and sparks before the residual currents fade. One controller object drives the shape, timing, colours and animated lights.
+
+- [Project and setup](07-LightningStrike/README.md) · [Blender scene](07-LightningStrike/LightningStrike.blend?raw=true) · [Game meshes](07-LightningStrike/Game/) · [PNG flipbooks](07-LightningStrike/Flipbooks/)
+- [User guide](07-LightningStrike/Documentation/USER_GUIDE.md) · [Technical guide](07-LightningStrike/Documentation/TECHNICAL_GUIDE.md) · [Compatibility](07-LightningStrike/Documentation/COMPATIBILITY.md) · [Validation](07-LightningStrike/Documentation/VALIDATION.md)
+- [Asset license](07-LightningStrike/LICENSE.md) · [Third-party notices](07-LightningStrike/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 
