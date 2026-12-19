@@ -1,0 +1,31 @@
+{
+  "name": "Explosion",
+  "author": "Dotmoss",
+  "fps": 60,
+  "length_s": 3.0,
+  "impact_s": 0.15,
+  "phases": [
+    {"name": "anticipation", "start_s": 0.00, "end_s": 0.15, "note": "energy gathers into the centre"},
+    {"name": "impact", "start_s": 0.15, "end_s": 0.35, "note": "core flash, shockwave launch, sparks"},
+    {"name": "expansion", "start_s": 0.35, "end_s": 0.80, "note": "fireball grows, refraction front travels out"},
+    {"name": "transition", "start_s": 0.80, "end_s": 1.50, "note": "fire cools through soot into smoke"},
+    {"name": "residual", "start_s": 1.50, "end_s": 2.50, "note": "smoke rises and thins, embers drift"},
+    {"name": "dissipation", "start_s": 2.50, "end_s": 3.00, "note": "smoke and dust fade out"}
+  ],
+  "elements": {
+    "core_flash": {"start_s": 0.15, "end_s": 0.41},
+    "fireball": {"start_s": 0.15, "end_s": 1.30},
+    "smoke": {"start_s": 0.30, "end_s": 2.60},
+    "ground_dust": {"start_s": 0.17, "end_s": 1.90},
+    "shockwave_refraction": {"start_s": 0.15, "end_s": 0.87, "radius_m": "(1 - exp(-6.5 * (t - 0.15))) * 6.0 + 0.15"},
+    "ground_ring": {"start_s": 0.15, "end_s": 0.77, "radius_m": "(1 - exp(-4.8 * (t - 0.15))) * 4.3 + 0.25"},
+    "heat_haze": {"start_s": 0.20, "end_s": 2.30},
+    "sparks": {"start_s": 0.15, "end_s": 1.75},
+    "residual_embers": {"start_s": 0.45, "end_s": 3.00}
+  },
+  "2d_usage": {
+    "flipbook_grid": "8x8",
+    "flipbook_frames": 64,
+    "note": "Play each flipbook over its element's start_s..end_s span; see Unity/Assets/Dotmoss/Explosion/Textures/EXP_Flipbooks.json for size and centre."
+  }
+}

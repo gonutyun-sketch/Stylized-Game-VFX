@@ -1,0 +1,24 @@
+unity=6000.6.6f1 api=Direct3D12 gpu=NVIDIA GeForce GTX 1660 SUPER
+pipeline=Explosion_URP opaqueTexture=True depthTexture=True
+shader Dotmoss/Explosion/Flipbook: found=True supported=True errors=0
+shader Dotmoss/Explosion/Additive: found=True supported=True errors=0
+shader Dotmoss/Explosion/Distortion: found=True supported=True errors=0
+shader Dotmoss/Explosion/Ground Ring: found=True supported=True errors=0
+shader Dotmoss/Explosion/Shard: found=True supported=True errors=0
+shader Dotmoss/Explosion/Showcase Grid: found=True supported=True errors=0
+t=0.08 particles=26 dome=off ring=off light=2.7
+t=0.20 particles=73 dome=1.81 ring=on light=25.5
+t=0.30 particles=162 dome=3.89 ring=on light=36.1
+t=0.45 particles=271 dome=5.30 ring=on light=35.7
+t=0.70 particles=223 dome=5.98 ring=on light=21.7
+t=1.00 particles=111 dome=off ring=off light=11.6
+t=1.50 particles=66 dome=off ring=off light=0.0
+t=2.20 particles=32 dome=off ring=off light=0.0
+t=2.80 particles=8 dome=off ring=off light=0.0
+refraction t=0.28 changed_pixels=2.04%
+refraction t=0.40 changed_pixels=1.95%
+refraction t=0.90 changed_pixels=0.69%
+particleDensity 1.0 -> sparks=80, 0.5 -> sparks=40
+quality Low: dome=False heat=False
+scale 2 -> localScale=2.00
+errors=0

@@ -11,6 +11,7 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Healing VFX | Four reusable collections and an animated material | Four 3D prefabs, surface aura and gallery | C# and clip tests passed. Unity playback unverified. |
 | Attack Up | Four reusable collections and an animated material | Four 3D prefabs, surface aura and gallery | C# and clip tests passed. Unity playback unverified. |
 | Lightning Strike | Procedural Geometry Nodes effect with one controller and two presets | No Unity package. FBX/GLB meshes, PNG flipbooks and WAV sound effects for any engine | Blender 5.2.2 renders, append and re-import checked. Engine playback unverified. |
+| Explosion | Volumetric fire and smoke, compositor refraction shockwave and one controller | Standalone prefab with pooling, quality levels, demo and performance scenes | Blender 5.2.2: every controller property and the refraction measured. Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shaders, playback and 1080p performance measured. Other engines untested. |
 
 ## 01 · Arcane Shield
 
@@ -80,6 +81,16 @@ A general-purpose lightning strike. A branching bolt forms, hits the ground and 
 - [Project and setup](07-LightningStrike/README.md) · [Blender scene](07-LightningStrike/LightningStrike.blend?raw=true) · [Game meshes](07-LightningStrike/Game/) · [PNG flipbooks](07-LightningStrike/Flipbooks/) · [Sound effects](07-LightningStrike/Audio/)
 - [User guide](07-LightningStrike/Documentation/USER_GUIDE.md) · [Technical guide](07-LightningStrike/Documentation/TECHNICAL_GUIDE.md) · [Compatibility](07-LightningStrike/Documentation/COMPATIBILITY.md) · [Validation](07-LightningStrike/Documentation/VALIDATION.md)
 - [Asset license](07-LightningStrike/LICENSE.md) · [Third-party notices](07-LightningStrike/THIRD_PARTY_NOTICES.md)
+
+## 08 · Explosion
+
+![Orange fireball with sparks over a dark grid floor](08-Explosion/Preview.jpg)
+
+A cinematic stylized explosion. Energy gathers, a white-gold core bursts into a translucent volumetric fireball, and a refraction shockwave bends the world around it. The fire cools into soot and rising smoke while sparks and embers fall. A standalone Unity URP prefab runs eight overlapping explosions at 1080p in under 1 ms of GPU time on a GTX 1660 SUPER.
+
+- [Project and setup](08-Explosion/README.md) · [Blender scene](08-Explosion/Explosion.blend?raw=true) · [Unity URP package](08-Explosion/Unity/Explosion_URP.unitypackage?raw=true) · [Game files](08-Explosion/Export/) · [Sound effects](08-Explosion/Audio/)
+- [User guide](08-Explosion/Documentation/USER_GUIDE.md) · [Unity guide](08-Explosion/Documentation/UNITY_GUIDE.md) · [Distortion guide](08-Explosion/Documentation/DISTORTION_GUIDE.md) · [Technical guide](08-Explosion/Documentation/TECHNICAL_GUIDE.md) · [Compatibility](08-Explosion/Documentation/COMPATIBILITY.md) · [Validation](08-Explosion/Documentation/VALIDATION.md)
+- [Asset license](08-Explosion/LICENSE.md) · [Third-party notices](08-Explosion/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 

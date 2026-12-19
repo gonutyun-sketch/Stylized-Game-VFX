@@ -1,0 +1,28 @@
+{
+  "EXP_Explosion": {
+    "size_m": 7.6,
+    "centre_height_m": 3.0,
+    "first_s": 0.16,
+    "last_s": 2.6,
+    "frames": 64,
+    "grid": "8x8",
+    "cell_px": 256,
+    "camera_elevation_deg": 20.0,
+    "camera_azimuth_deg": 30.0,
+    "projection": "orthographic",
+    "alpha": "straight"
+  },
+  "EXP_GroundDust": {
+    "size_m": 8.0,
+    "centre_height_m": 0.9,
+    "first_s": 0.17,
+    "last_s": 1.6,
+    "frames": 64,
+    "grid": "8x8",
+    "cell_px": 256,
+    "camera_elevation_deg": 20.0,
+    "camera_azimuth_deg": 30.0,
+    "projection": "orthographic",
+    "alpha": "straight"
+  }
+}
