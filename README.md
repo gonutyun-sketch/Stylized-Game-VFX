@@ -1,8 +1,8 @@
 # Stylized Game VFX
 
-Technical art studies and downloadable assets for stylized real-time effects. The projects include editable Blender scenes, custom GPU shaders, and Unity URP integration files.
+Technical art studies and downloadable assets for stylized real-time effects. The projects include editable Blender scenes, custom GPU shaders, and Unity assets for URP and the Built-in Render Pipeline.
 
-| Project | Blender | Unity URP | Validation documented in the original project |
+| Project | Blender | Unity and game assets | Validation documented in the original project |
 | --- | --- | --- | --- |
 | Arcane Shield | Editable scene and GPU renderer | FBX, textures, shaders, and C# driver for manual setup | Blender production scene tested on Windows. Unity runtime and performance unverified. |
 | Reality Fracture | Editable scene and GPU renderer | Experimental Unity 6 URP package, demo scene, and assets | Blender render checks documented. C# compilation and package references checked. Unity Editor playback, shader compilation, and runtime performance unverified. |
@@ -12,6 +12,7 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Attack Up | Four reusable collections and an animated material | Four 3D prefabs, surface aura and gallery | C# and clip tests passed. Unity playback unverified. |
 | Lightning Strike | Procedural Geometry Nodes effect with one controller and two presets | No Unity package. FBX/GLB meshes, PNG flipbooks and WAV sound effects for any engine | Blender 5.2.2 renders, append and re-import checked. Engine playback unverified. |
 | Explosion | Volumetric fire and smoke, compositor refraction shockwave and one controller | Standalone prefab with pooling, quality levels, demo and performance scenes | Blender 5.2.2: every controller property and the refraction measured. Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shaders, playback and 1080p performance measured. Other engines untested. |
+| Dimensional Shield | Created in Unity | Built-in Render Pipeline prefab, shaders, cinematic and interactive scenes | Unity 6000.6.6f1 on Windows (Direct3D 11). Package import, Play Mode, impact recovery and three quality settings checked. |
 
 ## 01 · Arcane Shield
 
@@ -91,6 +92,15 @@ A cinematic stylized explosion. Energy gathers, a white-gold core bursts into a 
 - [Project and setup](08-Explosion/README.md) · [Blender scene](08-Explosion/Explosion.blend?raw=true) · [Unity URP package](08-Explosion/Unity/Explosion_URP.unitypackage?raw=true) · [Game files](08-Explosion/Export/) · [Sound effects](08-Explosion/Audio/)
 - [User guide](08-Explosion/Documentation/USER_GUIDE.md) · [Unity guide](08-Explosion/Documentation/UNITY_GUIDE.md) · [Distortion guide](08-Explosion/Documentation/DISTORTION_GUIDE.md) · [Technical guide](08-Explosion/Documentation/TECHNICAL_GUIDE.md) · [Compatibility](08-Explosion/Documentation/COMPATIBILITY.md) · [Validation](08-Explosion/Documentation/VALIDATION.md)
 - [Asset license](08-Explosion/LICENSE.md) · [Third-party notices](08-Explosion/THIRD_PARTY_NOTICES.md)
+
+## 09 · Dimensional Shield
+
+[<img src="09-DimensionalShield/Preview.jpg" width="360" alt="Dimensional Shield showing overlapping fractures on the mesh and in the finished scene">](09-DimensionalShield/DIMENSIONAL_SHIELD_Process_Final_1080x1920_60FPS_Silent.mp4?raw=true)
+
+Fifty-eight interlocking plates deflect a barrage of 27 strikes. Each fracture closes independently while new shockwaves cross the surface. The eight-second loop includes a synchronized view of the mesh and the final render.
+
+- [Project and setup](09-DimensionalShield/README.md) · [Unity Built-in package](09-DimensionalShield/DimensionalShield.unitypackage?raw=true) · [Source ZIP](09-DimensionalShield/DIMENSIONAL_SHIELD_SOURCE.zip?raw=true) · [한국어 가이드](09-DimensionalShield/UNITY_GUIDE.md)
+- [Process](09-DimensionalShield/DIMENSIONAL_SHIELD_Process_1080x1920_60FPS_Silent.mp4?raw=true) · [Final](09-DimensionalShield/DIMENSIONAL_SHIELD_Final_1080x1920_60FPS_Silent.mp4?raw=true) · [Split comparison](09-DimensionalShield/DIMENSIONAL_SHIELD_Process_Final_1080x1920_60FPS_Silent.mp4?raw=true) · [Asset license](09-DimensionalShield/LICENSE.md) · [Third-party notices](09-DimensionalShield/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 

@@ -1,0 +1,388 @@
+{
+  "contact_frames": [
+    27,
+    45,
+    52,
+    77,
+    83,
+    121,
+    135,
+    140,
+    146,
+    166,
+    194,
+    197,
+    207,
+    245,
+    268,
+    276,
+    289,
+    292,
+    321,
+    332,
+    339,
+    343,
+    360,
+    392,
+    398,
+    417,
+    429
+  ],
+  "event_count": 242,
+  "videos": {
+    "comparison": {
+      "file": "DIMENSIONAL_SHIELD_Process_Final_1080x1920_60FPS_Silent.mp4",
+      "bytes": 53510591,
+      "sha256": "218429dd081b5d251a1a1fa3bc7f535f2348776211586869caac7a182b6b638a",
+      "frames": 480,
+      "seconds": 8,
+      "fps": 60,
+      "width": 1080,
+      "height": 1920,
+      "codec": "H.264 yuv420p",
+      "audio_streams": 0,
+      "faststart": true,
+      "pts_continuous": true,
+      "mean_RGB_seam_MAD": 1.0554,
+      "median_frame_MAD": 3.54,
+      "local_seam_median": 2.8338,
+      "lowest_mean_RGB": 42.616,
+      "min_pair_MAD": 0.7515,
+      "contact_patch_peaks": {
+        "process_top": [
+          253.0,
+          252.7,
+          253.0,
+          252.7,
+          251.3,
+          253.0,
+          251.3,
+          252.0,
+          252.3,
+          253.0,
+          253.7,
+          252.0,
+          250.3,
+          253.0,
+          253.0,
+          253.0,
+          253.0,
+          253.0,
+          253.7,
+          249.7,
+          253.0,
+          252.0,
+          253.7,
+          253.0,
+          252.0,
+          253.0,
+          252.3
+        ],
+        "final_bottom": [
+          253.7,
+          253.7,
+          253.7,
+          253.0,
+          252.0,
+          253.7,
+          253.3,
+          252.7,
+          253.7,
+          253.7,
+          253.0,
+          253.0,
+          253.0,
+          253.7,
+          253.0,
+          253.7,
+          253.7,
+          253.7,
+          253.7,
+          251.3,
+          253.7,
+          253.7,
+          253.7,
+          253.7,
+          253.0,
+          253.7,
+          253.3
+        ]
+      },
+      "playback": {
+        "wraps": [
+          [
+            479,
+            0,
+            8038
+          ],
+          [
+            479,
+            1,
+            16067
+          ],
+          [
+            479,
+            0,
+            24070
+          ],
+          [
+            479,
+            1,
+            32086
+          ],
+          [
+            479,
+            1,
+            40102
+          ]
+        ],
+        "width": 1080,
+        "height": 1920,
+        "duration": 8,
+        "total": 2405,
+        "dropped": 4,
+        "error": null
+      },
+      "first_playback": {
+        "wraps": [
+          [
+            479,
+            0,
+            8026
+          ],
+          [
+            479,
+            0,
+            16042
+          ],
+          [
+            479,
+            1,
+            24058
+          ],
+          [
+            479,
+            0,
+            32061
+          ],
+          [
+            479,
+            0,
+            40078
+          ]
+        ],
+        "width": 1080,
+        "height": 1920,
+        "duration": 8,
+        "total": 2402,
+        "dropped": 1,
+        "error": null
+      },
+      "playback_no_readback": {
+        "wraps": [
+          [
+            479,
+            0,
+            8012
+          ],
+          [
+            479,
+            0,
+            16028
+          ],
+          [
+            479,
+            0,
+            24045
+          ],
+          [
+            479,
+            1,
+            32074
+          ],
+          [
+            479,
+            0,
+            40077
+          ]
+        ],
+        "width": 1080,
+        "height": 1920,
+        "duration": 8,
+        "total": 2403,
+        "dropped": 0,
+        "error": null
+      }
+    },
+    "final": {
+      "file": "DIMENSIONAL_SHIELD_Final_1080x1920_60FPS_Silent.mp4",
+      "bytes": 54795601,
+      "sha256": "569dc85104334a56186ae8530f9ef3f0a9a76f08a372d9c19ebcfba84292e468",
+      "frames": 480,
+      "seconds": 8,
+      "fps": 60,
+      "width": 1080,
+      "height": 1920,
+      "codec": "H.264 yuv420p",
+      "audio_streams": 0,
+      "faststart": true,
+      "pts_continuous": true,
+      "mean_RGB_seam_MAD": 1.7119,
+      "median_frame_MAD": 5.917,
+      "local_seam_median": 5.5569,
+      "lowest_mean_RGB": 49.996,
+      "min_pair_MAD": 1.0445,
+      "contact_patch_peaks": {
+        "solo": [
+          253.7,
+          254.0,
+          253.7,
+          253.7,
+          253.0,
+          253.7,
+          253.7,
+          253.0,
+          253.7,
+          253.7,
+          253.7,
+          253.7,
+          253.3,
+          253.0,
+          253.7,
+          253.7,
+          253.7,
+          253.7,
+          253.3,
+          252.7,
+          253.0,
+          253.7,
+          253.7,
+          253.0,
+          253.0,
+          253.7,
+          253.7
+        ]
+      },
+      "playback": {
+        "wraps": [
+          [
+            479,
+            1,
+            8011
+          ],
+          [
+            479,
+            0,
+            16014
+          ],
+          [
+            479,
+            1,
+            24043
+          ],
+          [
+            479,
+            1,
+            32046
+          ],
+          [
+            479,
+            0,
+            40049
+          ]
+        ],
+        "width": 1080,
+        "height": 1920,
+        "duration": 8,
+        "total": 2402,
+        "dropped": 0,
+        "error": null
+      }
+    },
+    "process": {
+      "file": "DIMENSIONAL_SHIELD_Process_1080x1920_60FPS_Silent.mp4",
+      "bytes": 63161718,
+      "sha256": "889b4d63e438acb2f6ea44dfc1c2667d7fd4e27fd91175ce44d803ba7c3c8076",
+      "frames": 480,
+      "seconds": 8,
+      "fps": 60,
+      "width": 1080,
+      "height": 1920,
+      "codec": "H.264 yuv420p",
+      "audio_streams": 0,
+      "faststart": true,
+      "pts_continuous": true,
+      "mean_RGB_seam_MAD": 1.2147,
+      "median_frame_MAD": 4.7538,
+      "local_seam_median": 4.1871,
+      "lowest_mean_RGB": 37.452,
+      "min_pair_MAD": 0.4084,
+      "contact_patch_peaks": {
+        "solo": [
+          253.0,
+          253.0,
+          253.0,
+          253.7,
+          253.0,
+          253.0,
+          253.0,
+          252.3,
+          253.0,
+          253.0,
+          253.0,
+          253.0,
+          251.3,
+          253.0,
+          253.0,
+          253.0,
+          253.0,
+          253.0,
+          253.7,
+          251.0,
+          253.7,
+          253.0,
+          253.0,
+          253.7,
+          253.7,
+          253.0,
+          253.0
+        ]
+      },
+      "playback": {
+        "wraps": [
+          [
+            479,
+            1,
+            8007
+          ],
+          [
+            479,
+            1,
+            16023
+          ],
+          [
+            479,
+            1,
+            24026
+          ],
+          [
+            479,
+            0,
+            32028
+          ],
+          [
+            479,
+            1,
+            40045
+          ]
+        ],
+        "width": 1080,
+        "height": 1920,
+        "duration": 8,
+        "total": 2405,
+        "dropped": 0,
+        "error": null
+      }
+    }
+  }
+}
