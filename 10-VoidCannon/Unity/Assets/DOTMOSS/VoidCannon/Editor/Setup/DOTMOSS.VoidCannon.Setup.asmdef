@@ -1,0 +1,10 @@
+{
+    "name": "DOTMOSS.VoidCannon.Setup",
+    "rootNamespace": "DOTMOSS.VoidCannon.Setup",
+    "references": [],
+    "includePlatforms": [ "Editor" ],
+    "autoReferenced": false,
+    "versionDefines": [
+        { "name": "com.unity.render-pipelines.universal", "expression": "17.0", "define": "DOTMOSS_VOIDCANNON_URP" }
+    ]
+}

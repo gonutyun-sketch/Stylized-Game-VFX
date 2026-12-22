@@ -13,6 +13,7 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Lightning Strike | Procedural Geometry Nodes effect with one controller and two presets | No Unity package. FBX/GLB meshes, PNG flipbooks and WAV sound effects for any engine | Blender 5.2.2 renders, append and re-import checked. Engine playback unverified. |
 | Explosion | Volumetric fire and smoke, compositor refraction shockwave and one controller | Standalone prefab with pooling, quality levels, demo and performance scenes | Blender 5.2.2: every controller property and the refraction measured. Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shaders, playback and 1080p performance measured. Other engines untested. |
 | Dimensional Shield | Created in Unity | Built-in Render Pipeline prefab, shaders, cinematic and interactive scenes | Unity 6000.6.6f1 on Windows (Direct3D 11). Package import, Play Mode, impact recovery and three quality settings checked. |
+| Void Cannon | No Blender file in this release | Two URP prefabs (cannon and shield), shaders, sounds, C# components and demo scene | Unity 6000.6.6f1 with URP 17.6 on Windows: package import, playback, all four rendering paths and 1080p/1440p performance measured. Other versions and platforms untested. |
 
 ## 01 · Arcane Shield
 
@@ -101,6 +102,15 @@ Fifty-eight interlocking plates deflect a barrage of 27 strikes. Each fracture c
 
 - [Project and setup](09-DimensionalShield/README.md) · [Unity Built-in package](09-DimensionalShield/DimensionalShield.unitypackage?raw=true) · [Source ZIP](09-DimensionalShield/DIMENSIONAL_SHIELD_SOURCE.zip?raw=true) · [한국어 가이드](09-DimensionalShield/UNITY_GUIDE.md)
 - [Process](09-DimensionalShield/DIMENSIONAL_SHIELD_Process_1080x1920_60FPS_Silent.mp4?raw=true) · [Final](09-DimensionalShield/DIMENSIONAL_SHIELD_Final_1080x1920_60FPS_Silent.mp4?raw=true) · [Split comparison](09-DimensionalShield/DIMENSIONAL_SHIELD_Process_Final_1080x1920_60FPS_Silent.mp4?raw=true) · [Asset license](09-DimensionalShield/LICENSE.md) · [Third-party notices](09-DimensionalShield/THIRD_PARTY_NOTICES.md)
+
+## 10 · Void Cannon
+
+![Black sun charging, dark beam hitting a hexagonal shield, shield glowing orange at its limit](10-VoidCannon/Preview.jpg)
+
+A black sun charges and fires a dark volumetric beam into a hexagonal energy shield. Waves run across the cells, the shield heats from blue to orange, cracks and can break apart. Cannon and shield are separate prefabs that also work on their own. On a GTX 1660 SUPER the whole effect adds 1.7–2.3 ms at 1080p in the demo view, more when it fills the picture.
+
+- [Project and setup](10-VoidCannon/README.md) · [한국어 설명서](10-VoidCannon/README_KO.md) · [Unity URP package](10-VoidCannon/Unity/VoidCannon.unitypackage?raw=true) · [Source](10-VoidCannon/Unity/Assets/DOTMOSS/VoidCannon/)
+- [Test report in Korean](10-VoidCannon/TEST_REPORT_KO.md) · [Asset license](10-VoidCannon/LICENSE.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 

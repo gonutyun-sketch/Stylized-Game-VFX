@@ -1,0 +1,19 @@
+{
+    "name": "DOTMOSS.VoidCannon",
+    "rootNamespace": "DOTMOSS.VoidCannon",
+    "references": [
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "DOTMOSS_VOIDCANNON_URP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.render-pipelines.universal",
+            "expression": "17.0",
+            "define": "DOTMOSS_VOIDCANNON_URP"
+        }
+    ]
+}
