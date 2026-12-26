@@ -1,0 +1,7 @@
+{
+    "name": "Dotmoss.HolyShield.Editor",
+    "rootNamespace": "Dotmoss.HolyShield.EditorTools",
+    "references": [ "Dotmoss.HolyShield", "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime" ],
+    "includePlatforms": [ "Editor" ],
+    "autoReferenced": false
+}

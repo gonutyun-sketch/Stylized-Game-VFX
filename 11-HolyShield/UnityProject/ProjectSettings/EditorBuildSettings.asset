@@ -1,0 +1,11 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Dotmoss/HolyShield/Demo/HolyShield_Demo.unity
+    guid: 2de2b349a3c59ef4cacc0f1f847606d9
+  m_configObjects: {}

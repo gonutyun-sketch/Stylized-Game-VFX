@@ -1,0 +1,6 @@
+{
+    "name": "Dotmoss.HolyShield.Demo",
+    "rootNamespace": "Dotmoss.HolyShield.Demo",
+    "references": [ "Dotmoss.HolyShield" ],
+    "autoReferenced": false
+}

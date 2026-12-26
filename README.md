@@ -14,6 +14,7 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Explosion | Volumetric fire and smoke, compositor refraction shockwave and one controller | Standalone prefab with pooling, quality levels, demo and performance scenes | Blender 5.2.2: every controller property and the refraction measured. Unity 6000.6.6f1 with URP 17.6 on Windows (Direct3D 12): shaders, playback and 1080p performance measured. Other engines untested. |
 | Dimensional Shield | Created in Unity | Built-in Render Pipeline prefab, shaders, cinematic and interactive scenes | Unity 6000.6.6f1 on Windows (Direct3D 11). Package import, Play Mode, impact recovery and three quality settings checked. |
 | Void Cannon | No Blender file in this release | Two URP prefabs (cannon and shield), shaders, sounds, C# components and demo scene | Unity 6000.6.6f1 with URP 17.6 on Windows: package import, playback, all four rendering paths and 1080p/1440p performance measured. Other versions and platforms untested. |
+| Holy Shield | Based on a Blender film, no Blender file in this release | Five URP prefabs, shaders, C# component with API and events, demo scene, complete Unity project. No sound. | Unity 6000.6.6f1 with URP 17.6 on Windows: package import into another project, 24 automated tests, player build and 1080p performance measured. Other versions and platforms untested. |
 
 ## 01 · Arcane Shield
 
@@ -111,6 +112,15 @@ A black sun charges and fires a dark volumetric beam into a hexagonal energy shi
 
 - [Project and setup](10-VoidCannon/README.md) · [한국어 설명서](10-VoidCannon/README_KO.md) · [Unity URP package](10-VoidCannon/Unity/VoidCannon.unitypackage?raw=true) · [Source](10-VoidCannon/Unity/Assets/DOTMOSS/VoidCannon/)
 - [Test report in Korean](10-VoidCannon/TEST_REPORT_KO.md) · [Asset license](10-VoidCannon/LICENSE.md)
+
+## 11 · Holy Shield
+
+![Platinum and champagne-gold energy dome hit by violet magic](11-HolyShield/Preview/HolyShield_Main.jpg)
+
+A dome of platinum and champagne-gold plasma with a corona of light. Hits dent it and send waves along its curve, violet magic is purified into gold and stored, and at full energy the shield breaks out in a full activation. On a GTX 1660 SUPER the High preset adds 2.1–2.6 ms at 1080p in the demo view and about 9 ms when it fills the picture under heavy fire.
+
+- [Project and setup](11-HolyShield/README.md) · [Unity URP package](https://github.com/gonutyun-sketch/Stylized-Game-VFX/releases/download/holy-shield-v1.0.0/Dotmoss_HolyShield_1.0.0_URP.unitypackage) · [Release](https://github.com/gonutyun-sketch/Stylized-Game-VFX/releases/tag/holy-shield-v1.0.0) · [Unity project](11-HolyShield/UnityProject/)
+- [Manual](11-HolyShield/Documentation/MANUAL.md) · [Test report](11-HolyShield/Documentation/TEST_REPORT.md) · [Asset license](11-HolyShield/LICENSE.md) · [Third-party notices](11-HolyShield/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 

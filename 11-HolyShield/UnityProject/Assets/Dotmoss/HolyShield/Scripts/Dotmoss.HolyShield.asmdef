@@ -1,0 +1,6 @@
+{
+    "name": "Dotmoss.HolyShield",
+    "rootNamespace": "Dotmoss.HolyShield",
+    "references": [ "Unity.RenderPipelines.Core.Runtime", "Unity.RenderPipelines.Universal.Runtime" ],
+    "autoReferenced": true
+}

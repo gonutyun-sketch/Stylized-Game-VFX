@@ -1,0 +1,24 @@
+.root { flex-grow: 1; -unity-font-style: normal; color: rgb(226, 226, 232); font-size: 12px; }
+.stage { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.panel { position: absolute; left: 18px; top: 18px; width: 264px; padding: 14px 16px 12px 16px; background-color: rgba(9, 12, 20, 0.74); border-radius: 8px; border-width: 1px; border-color: rgba(255, 226, 180, 0.14); }
+.title { font-size: 19px; letter-spacing: 3px; color: rgb(255, 236, 206); padding: 0; margin: 0; }
+.by { font-size: 10px; letter-spacing: 1px; color: rgb(150, 154, 170); padding: 0; margin: 1px 0 8px 0; }
+.head { font-size: 10px; letter-spacing: 1px; color: rgb(214, 186, 140); padding: 0; margin: 10px 0 3px 0; }
+.row { flex-direction: row; margin-left: -2px; margin-right: -2px; }
+.button { flex-grow: 1; flex-basis: 0; height: 25px; margin: 2px; padding: 0 2px; font-size: 11px; color: rgb(226, 226, 232); background-color: rgba(255, 255, 255, 0.07); border-width: 1px; border-color: rgba(255, 255, 255, 0.10); border-radius: 4px; -unity-text-align: middle-center; white-space: nowrap; }
+.button:hover { background-color: rgba(255, 226, 180, 0.20); }
+.button:active { background-color: rgba(255, 226, 180, 0.36); }
+.on { background-color: rgba(255, 214, 150, 0.28); border-color: rgba(255, 220, 160, 0.6); }
+.button.gold { color: rgb(30, 22, 12); background-color: rgb(236, 204, 150); }
+.button.gold:hover { background-color: rgb(255, 228, 180); }
+.check { margin: 2px 0; }
+.check > .unity-label { min-width: 150px; color: rgb(226, 226, 232); font-size: 12px; }
+.slide { margin: 2px 0; }
+.slide > .unity-label { min-width: 72px; width: 72px; color: rgb(190, 192, 204); font-size: 11px; }
+.bar { height: 16px; margin: 4px 0; background-color: rgba(255, 255, 255, 0.07); border-radius: 3px; overflow: hidden; }
+.fill { position: absolute; left: 0; top: 0; bottom: 0; width: 0; background-color: rgb(216, 176, 112); }
+.bar-text { position: absolute; left: 0; right: 0; top: 0; bottom: 0; font-size: 10px; -unity-text-align: middle-center; color: rgb(255, 255, 255); margin: 0; padding: 0; }
+.corner { position: absolute; right: 22px; top: 16px; align-items: flex-end; }
+.fps { font-size: 22px; color: rgb(255, 236, 206); margin: 0; padding: 0; }
+.state { font-size: 11px; color: rgb(170, 174, 188); margin: 0; padding: 0; }
+.hint { position: absolute; right: 22px; bottom: 14px; font-size: 11px; color: rgb(150, 154, 170); }
