@@ -1,0 +1,13 @@
+# Rights review · Seven Elements 1.0.0
+
+| Resource and source | Applicable terms | Commercial use, changes and sharing | Credit |
+| --- | --- | --- | --- |
+| Dotmoss V2 seal drawings, derived masks, meshes, Unity code and content, scene, exports, screenshots and guides | [Asset license](../LICENSE.md) | Commercial end products and modification permitted. Free asset redistribution with license and change notice. No standalone asset resale. | CELESTIAL JUDGMENT — Dotmoss |
+| Dotmoss [Blender builder](../Source/BuildStage.py), following the repository’s project 04 precedent | [GPL v3 or later](../Source/LICENSE-GPL-3.0.txt) | Commercial use and modification allowed. Redistribution under GPL with notices, source and change statements where applicable. No extra asset restrictions. | Preserve license and notices |
+| Adobe, [Noto Sans KR](https://github.com/google/fonts/tree/main/ofl/notosanskr) | [OFL 1.1](https://raw.githubusercontent.com/google/fonts/main/ofl/notosanskr/OFL.txt) | Commercial document embedding and subsetting permitted. No standalone fonts supplied. Font redistribution and modification subject to OFL including reserved names. | Copyright and license identified in notices |
+| Unity, [URP and Core](https://docs.unity3d.com/Packages/com.unity.render-pipelines.universal@17.6/manual/index.html) | Installed Unity Companion License declarations and package notices | For Unity-dependent projects under applicable terms. No standalone redistribution of these dependencies under Dotmoss terms. Test Framework is an editor dependency. | Preserve applicable Unity and vendor notices |
+| Unity Technologies, [Windows player](https://unity.com/legal/editor-terms-of-service/software) including Mono and bundled Microsoft components | Unity software terms and applicable component licenses | Integrated demo only. No blanket modification or standalone redistribution rights. Commercial deployment depends on applicable Unity eligibility and terms. | Runtime notices and license files in the Windows archive |
+
+The Blender application, Python environment, Unity Editor and package cache are excluded. The Windows archive carries the URP and Core third-party acknowledgements including NVIDIA FXAA, RadeonRays, Bullet and Sobol. Inclusion of a notice does not imply the feature runs. No user recordings or third-party cinematic stems are licensed here.
+
+Scope covers the supplied project provenance and the packaged files. It does not establish exclusive authorship of AI-assisted material, independently prove global uniqueness, audit vendor source code, or determine a publisher’s Unity plan eligibility. See [notices](../THIRD_PARTY_NOTICES.md).

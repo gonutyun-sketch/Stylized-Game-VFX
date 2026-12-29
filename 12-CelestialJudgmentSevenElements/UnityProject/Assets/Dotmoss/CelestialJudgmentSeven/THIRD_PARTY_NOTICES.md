@@ -1,0 +1,1 @@
+The seven seals, procedural geometry, scripts, grid and shader code are original Dotmoss project assets created with AI assistance. No recordings, sound components, third-party art or embedded libraries are included. Unity, URP and Unity Test Framework remain under their own terms. The demo uses Unity's built-in user interface.

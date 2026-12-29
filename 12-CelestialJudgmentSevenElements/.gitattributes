@@ -1,0 +1,8 @@
+*.pdf binary
+*.blend binary
+*.glb binary
+*.fbx binary
+*.jpg binary
+*.png binary
+# Preserve serialized Unity payloads byte for byte.
+UnityProject/** -text

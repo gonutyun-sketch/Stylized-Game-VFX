@@ -15,6 +15,7 @@ Technical art studies and downloadable assets for stylized real-time effects. Th
 | Dimensional Shield | Created in Unity | Built-in Render Pipeline prefab, shaders, cinematic and interactive scenes | Unity 6000.6.6f1 on Windows (Direct3D 11). Package import, Play Mode, impact recovery and three quality settings checked. |
 | Void Cannon | No Blender file in this release | Two URP prefabs (cannon and shield), shaders, sounds, C# components and demo scene | Unity 6000.6.6f1 with URP 17.6 on Windows: package import, playback, all four rendering paths and 1080p/1440p performance measured. Other versions and platforms untested. |
 | Holy Shield | Based on a Blender film, no Blender file in this release | Five URP prefabs, shaders, C# component with API and events, demo scene, complete Unity project. No sound. | Unity 6000.6.6f1 with URP 17.6 on Windows: package import into another project, 24 automated tests, player build and 1080p performance measured. Other versions and platforms untested. |
+| Celestial Judgment · Seven Elements | Editable EEVEE scene, packed images, builder, FBX and GLB | Five silent URP prefabs, public API, seven aerial seals and a playable demo | Blender 5.2.2 and Unity 6000.6.6f1 URP 17.6 on Windows. Clean import, 13 tests, x64 build and 1080p offscreen measurements. |
 
 ## 01 · Arcane Shield
 
@@ -121,6 +122,16 @@ A dome of platinum and champagne-gold plasma with a corona of light. Hits dent i
 
 - [Project and setup](11-HolyShield/README.md) · [Unity URP package](https://github.com/gonutyun-sketch/Stylized-Game-VFX/releases/download/holy-shield-v1.0.0/Dotmoss_HolyShield_1.0.0_URP.unitypackage) · [Release](https://github.com/gonutyun-sketch/Stylized-Game-VFX/releases/tag/holy-shield-v1.0.0) · [Unity project](11-HolyShield/UnityProject/)
 - [Manual](11-HolyShield/Documentation/MANUAL.md) · [Test report](11-HolyShield/Documentation/TEST_REPORT.md) · [Asset license](11-HolyShield/LICENSE.md) · [Third-party notices](11-HolyShield/THIRD_PARTY_NOTICES.md)
+
+## 12 · Celestial Judgment — Seven Elements
+
+![Seven aerial seals fire a platinum column into a dark grid](12-CelestialJudgmentSevenElements/Preview/Judgment.jpg)
+
+Seven independently rotating seals gather high above a single point. Their energy flows into a platinum beam and expands across the floor in waves. This silent edition is separate from the sword in project 04.
+
+- [Project and setup](12-CelestialJudgmentSevenElements/README.md) · [Unity project](12-CelestialJudgmentSevenElements/UnityProject/) · [Blender scene](12-CelestialJudgmentSevenElements/Blender/CelestialJudgment.blend)
+- [English guide](12-CelestialJudgmentSevenElements/Documentation/UserGuide_EN.pdf) · [한국어 가이드](12-CelestialJudgmentSevenElements/Documentation/UserGuide_KR.pdf) · [API](12-CelestialJudgmentSevenElements/Documentation/API_REFERENCE.md) · [Validation](12-CelestialJudgmentSevenElements/Documentation/VALIDATION_REPORT.md)
+- [Asset license](12-CelestialJudgmentSevenElements/LICENSE.md) · [Third-party notices](12-CelestialJudgmentSevenElements/THIRD_PARTY_NOTICES.md)
 
 Use **Code → Download ZIP** to keep the project directories and rendering dependencies together.
 
